@@ -10,7 +10,6 @@ I’m inspired by other developers, and my goal is to gain as much experience as
 - Cybersecurity basics  
 - Networking basics  
 - Game development  
-- Reverse engineering basics  
 - HTML & CSS basics  
 
 ![My Skills](https://skillicons.dev/icons?i=lua,python,java,html,css)
