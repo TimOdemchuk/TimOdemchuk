@@ -1,4 +1,4 @@
-## Hello! I am Tim 👋
+## Hello! I am Tim
 I’m inspired by other developers, and my goal is to gain as much experience as possible while improving my problem solving skills.
 
 ### **Programming Languages**
