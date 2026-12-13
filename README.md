@@ -13,4 +13,5 @@ I'm a Cybersecurity student specializing in Networking, System Security, and Low
 ### Projects
 - **[Zartha-Obfuscator](https://github.com/TimOdemchuk/Zartha-Obfuscator):** A Lua 5.1-5.4 bytecode obfuscator which I've written in Lua utilizing a custom VM and control flow flattening.
 - **Multiplayer Roblox Game (2 Years):** Created a robust OOP codebase from scratch using custom networking/replication and client/server anticheats in Luau.
+
 ![My Skills](https://skillicons.dev/icons?i=lua,python,java,linux,powershell)
