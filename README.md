@@ -16,4 +16,4 @@ I'm a Cybersecurity student specializing in Networking, System Security, and Low
 - **[Ai-Packet-Classifier](https://github.com/TimOdemchuk/Ai-Packet-Classifier)**: A PyTorch neural network that is trained on UNSW-NB15 network traffic to detect attacks vs normal traffic (with around 99.6% test accuracy).
 - **Multiplayer Roblox Game (2 Years):** Created a robust OOP codebase from scratch using custom networking/replication and client/server anticheats in Luau.
 
-![My Skills](https://skillicons.dev/icons?i=lua,python,java,linux,powershell)
+![My Skills](https://skillicons.dev/icons?i=lua,python,java,linux,powershell,pytorch)
