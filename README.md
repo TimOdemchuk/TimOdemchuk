@@ -4,7 +4,7 @@ I'm a Cybersecurity student specializing in Networking, System Security, and Low
 
 ### Languages
 - **Lua / Luau:** My primary language. It's used for compiling bytecode, developing custom VMs, AST parsing, obfuscating control flow and game systems such as client/server networking, raycasting, and physics movement.
-- **Python and Java:** Used for basic scripting and some OOP development.
+- **Python and Java:** Used for basic scripting and some OOP development, and learning how to build neural networks in PyTorch.
 
 ### Skills
 - **Networking:** VLANs, configuring switches and routers using Cisco Packet Tracer, DHCP, DNS filtering, and hosting Linux servers.
